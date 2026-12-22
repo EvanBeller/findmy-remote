@@ -1,0 +1,15 @@
+alias: FindMy Remote - Play iPhone Sound
+description: Redacted example for the ESP32 FindMy Remote webhook.
+triggers:
+  - trigger: webhook
+    webhook_id: REPLACE_WITH_A_LONG_RANDOM_SECRET
+    allowed_methods:
+      - POST
+    local_only: false
+conditions: []
+actions:
+  - action: icloud.play_sound
+    data:
+      account: REPLACE_WITH_YOUR_APPLE_ACCOUNT
+      device_name: REPLACE_WITH_DEVICE_NAME_AS_SHOWN_IN_FIND_MY
+mode: single

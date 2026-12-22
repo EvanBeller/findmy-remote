@@ -1,0 +1,222 @@
+{
+  "units": "mm",
+  "overall_mm": [
+    46,
+    215,
+    32.5
+  ],
+  "chassis": "Unmodified internal_chassis_V4.STEP, rotated +120 degrees about (1,1,1), translated X=14.859",
+  "button": {
+    "back_face_datum_z_mm": 2.54,
+    "required_depth_mm": 22.86,
+    "provisional_diameter_mm": 28,
+    "floor_internal_z_mm": 26.8,
+    "depth_clearance_mm": 1.4,
+    "actual_body_width_and_terminals": "Not supplied; provisional envelope only"
+  },
+  "mounts": {
+    "active_xy": [
+      [
+        0,
+        -8.255
+      ],
+      [
+        0,
+        181.864
+      ]
+    ],
+    "clearance_diameter_mm": 4.6,
+    "nut_access_diameter_mm": 18,
+    "nut_seat_z_mm": 17,
+    "placeholders_xy": [
+      [
+        -15.6845,
+        70.5485
+      ],
+      [
+        15.6845,
+        70.5485
+      ]
+    ],
+    "placeholder_chassis_hole_mm": 3.81
+  },
+  "checks": {
+    "shell_base": {
+      "valid": true,
+      "solids": 1
+    },
+    "shell_front": {
+      "valid": true,
+      "solids": 1
+    },
+    "chassis_reference": {
+      "valid": true,
+      "solids": 1
+    },
+    "button_envelope_reference": {
+      "valid": true,
+      "solids": 1
+    },
+    "shell_base__chassis_reference": 0.0,
+    "shell_front__chassis_reference": 0.0,
+    "shell_base__shell_front": 0.0,
+    "shell_base__button_envelope_reference": 0.0,
+    "base__button_with_1mm_extra_depth": 0.0
+  },
+  "hardware_fit": [
+    {
+      "position_xy": [
+        0,
+        -8.255
+      ],
+      "shaft_overlap_mm3": {
+        "base": 0.0,
+        "top": 0.0,
+        "chassis": 0.0
+      },
+      "nut_overlap_mm3": {
+        "base": 0.0,
+        "chassis": 0.0
+      },
+      "circular_access_disk_inside_outer_floor": true
+    },
+    {
+      "position_xy": [
+        0,
+        181.864
+      ],
+      "shaft_overlap_mm3": {
+        "base": 0.0,
+        "top": 0.0,
+        "chassis": 0.0
+      },
+      "nut_overlap_mm3": {
+        "base": 0.0,
+        "chassis": 0.0
+      },
+      "circular_access_disk_inside_outer_floor": true
+    }
+  ],
+  "screw_lengths": [
+    {
+      "inches": 0.75,
+      "mm": 19.049999999999997,
+      "tip_z_mm": 15.849999999999998,
+      "thread_beyond_max_nut_mm": -4.452000000000002,
+      "protrusion_below_base_mm": 0
+    },
+    {
+      "inches": 1,
+      "mm": 25.4,
+      "tip_z_mm": 22.2,
+      "thread_beyond_max_nut_mm": 1.8979999999999997,
+      "protrusion_below_base_mm": 0
+    },
+    {
+      "inches": 1.25,
+      "mm": 31.75,
+      "tip_z_mm": 28.55,
+      "thread_beyond_max_nut_mm": 8.248000000000001,
+      "protrusion_below_base_mm": 0
+    },
+    {
+      "inches": 1.5,
+      "mm": 38.099999999999994,
+      "tip_z_mm": 34.89999999999999,
+      "thread_beyond_max_nut_mm": 14.597999999999992,
+      "protrusion_below_base_mm": 5.599999999999991
+    }
+  ],
+  "hardware_assumptions": {
+    "screw_nominal_diameter_mm": 4.1656,
+    "nut_max_across_flats_mm": 8.7376,
+    "nut_max_thickness_mm": 3.302,
+    "head_style": "illustrative cylindrical head; flat under-head length datum, not countersunk",
+    "washer": "none",
+    "nut_seat_z_mm": 17,
+    "under_head_plane_z_mm": -3.2,
+    "reference_source": "https://boltdepot.com/Product-Details?product=2644"
+  },
+  "sampled_insertion_check": [
+    {
+      "chassis_lift_mm": 40,
+      "intersection_mm3": 0.0
+    },
+    {
+      "chassis_lift_mm": 32,
+      "intersection_mm3": 0.0
+    },
+    {
+      "chassis_lift_mm": 24,
+      "intersection_mm3": 0.0
+    },
+    {
+      "chassis_lift_mm": 20,
+      "intersection_mm3": 0.0
+    },
+    {
+      "chassis_lift_mm": 16,
+      "intersection_mm3": 0.0
+    },
+    {
+      "chassis_lift_mm": 12,
+      "intersection_mm3": 0.0
+    },
+    {
+      "chassis_lift_mm": 8,
+      "intersection_mm3": 0.0
+    },
+    {
+      "chassis_lift_mm": 6,
+      "intersection_mm3": 0.0
+    },
+    {
+      "chassis_lift_mm": 4,
+      "intersection_mm3": 0.0
+    },
+    {
+      "chassis_lift_mm": 2,
+      "intersection_mm3": 0.0
+    },
+    {
+      "chassis_lift_mm": 1,
+      "intersection_mm3": 0.0
+    },
+    {
+      "chassis_lift_mm": 0,
+      "intersection_mm3": 0.0
+    }
+  ],
+  "sampled_cover_closure_check": [
+    {
+      "cover_lift_mm": 20,
+      "base_intersection_mm3": 0.0,
+      "chassis_intersection_mm3": 0.0
+    },
+    {
+      "cover_lift_mm": 10,
+      "base_intersection_mm3": 0.0,
+      "chassis_intersection_mm3": 0.0
+    },
+    {
+      "cover_lift_mm": 5,
+      "base_intersection_mm3": 0.0,
+      "chassis_intersection_mm3": 0.0
+    },
+    {
+      "cover_lift_mm": 2,
+      "base_intersection_mm3": 0.0,
+      "chassis_intersection_mm3": 0.0
+    },
+    {
+      "cover_lift_mm": 1,
+      "base_intersection_mm3": 0.0,
+      "chassis_intersection_mm3": 0.0
+    },
+    {
+      "cover_lift_mm": 0,
+      "base_intersection_mm3": 0.0,
+      "chassis_intersection_mm3": 0.0
+    }
+  ]
+}

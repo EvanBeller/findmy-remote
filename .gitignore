@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+*.log
+*.pem
+*.key
+*.p12
+*.env
+secrets.h
+credentials.h
+private-config.*
+.idea/
+.vscode/
+build/
+__pycache__/
+*.pyc
